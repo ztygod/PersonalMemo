@@ -9,6 +9,9 @@ import android.widget.Button;
 import android.widget.ListView;
 import android.widget.TextView;
 
+import com.example.personalmemo.data.Note;
+import com.example.personalmemo.data.NoteDatabaseHelper;
+
 import java.util.List;
 
 /** 主页面：查询全部记录，点击记录进入编辑页。 */

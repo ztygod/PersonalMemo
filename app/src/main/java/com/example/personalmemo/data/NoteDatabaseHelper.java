@@ -1,4 +1,4 @@
-package com.example.personalmemo;
+package com.example.personalmemo.data;
 
 import android.content.ContentValues;
 import android.content.Context;

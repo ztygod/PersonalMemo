@@ -16,6 +16,10 @@ import android.widget.Toast;
 import android.window.OnBackInvokedCallback;
 import android.window.OnBackInvokedDispatcher;
 
+import com.example.personalmemo.data.Note;
+import com.example.personalmemo.data.NoteDatabaseHelper;
+import com.example.personalmemo.data.NoteValidator;
+
 import java.time.LocalDate;
 
 /** 编辑页面：新增、修改和删除共用这个页面。 */

@@ -7,6 +7,8 @@ import android.view.ViewGroup;
 import android.widget.ArrayAdapter;
 import android.widget.TextView;
 
+import com.example.personalmemo.data.Note;
+
 import java.util.ArrayList;
 
 /** 把每条备忘录的标题、日期和内容摘要显示到列表中。 */

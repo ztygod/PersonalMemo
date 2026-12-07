@@ -1,4 +1,4 @@
-package com.example.personalmemo;
+package com.example.personalmemo.data;
 
 /** 一条备忘录的数据，与界面和数据库操作分开。 */
 public final class Note {

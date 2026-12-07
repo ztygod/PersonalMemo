@@ -1,4 +1,4 @@
-package com.example.personalmemo;
+package com.example.personalmemo.data;
 
 import java.time.LocalDate;
 import java.time.format.DateTimeParseException;

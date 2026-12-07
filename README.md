@@ -33,17 +33,19 @@
 
 ## 代码结构
 
+主源码位于 `app/src/main/`，Java 包名为 `com.example.personalmemo`。
+
 | 文件 | 作用 |
 | --- | --- |
-| `MainActivity.java` | 列表页面、查询数据、跳转编辑页面 |
+| `AndroidManifest.xml` | 声明应用入口和编辑页面 |
+| `MainActivity.java`、`NoteAdapter.java` | 查询并显示备忘录列表 |
 | `EditNoteActivity.java` | 新增、编辑、删除、日期选择、草稿恢复和返回确认 |
-| `Note.java` | 备忘录数据模型 |
-| `NoteDatabaseHelper.java` | 创建数据库，执行查询、新增、修改和删除 |
-| `NoteValidator.java` | 标题、内容和日期的输入校验 |
-| `NoteAdapter.java` | 将每条记录显示到 ListView 中 |
+| `data/Note.java` | 备忘录数据模型 |
+| `data/NoteDatabaseHelper.java` | 创建数据库，执行查询、新增、修改和删除 |
+| `data/NoteValidator.java` | 标题、内容和日期的输入校验 |
 | `res/layout/` | 两个页面和列表项的 XML 布局 |
-
-代码位于 `app/src/main/java/com/example/personalmemo/`。数据模型、数据库操作与页面分开，采用基础的分层组织方式。
+| `res/values/` | 文字、颜色、应用主题和控件样式 |
+| `res/mipmap-anydpi/` | 应用启动图标 |
 
 ## 数据库
 

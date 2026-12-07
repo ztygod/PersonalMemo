@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">个人备忘录</string>
+    <string name="main_title">我的备忘录</string>
+    <string name="add_note">新增备忘录</string>
+    <string name="edit_note">编辑备忘录</string>
+    <string name="list_summary">共 %1$d 条备忘录 · 按日期倒序排列</string>
+    <string name="empty_notes">还没有备忘录\n点击下方按钮，记录一件事情吧</string>
+    <string name="retry">重新加载</string>
+    <string name="title_label">标题</string>
+    <string name="title_hint">请输入标题（最多 40 字）</string>
+    <string name="date_label">日期</string>
+    <string name="date_hint">选择日期</string>
+    <string name="content_label">内容</string>
+    <string name="content_hint">记录具体事项（选填，最多 2000 字）</string>
+    <string name="save">保存</string>
+    <string name="delete">删除这条备忘录</string>
+    <string name="delete_title">删除备忘录</string>
+    <string name="delete_message">确定删除“%1$s”吗？删除后无法恢复。</string>
+    <string name="confirm_delete">删除</string>
+    <string name="cancel">取消</string>
+    <string name="saved">已保存</string>
+    <string name="deleted">已删除</string>
+    <string name="nothing_changed">内容没有变化</string>
+    <string name="discard_title">放弃修改？</string>
+    <string name="discard_message">当前内容尚未保存，返回后将丢失。</string>
+    <string name="discard">放弃修改</string>
+    <string name="keep_editing">继续编辑</string>
+    <string name="error_title_required">请输入标题</string>
+    <string name="error_title_long">标题不能超过 40 字</string>
+    <string name="error_content_long">内容不能超过 2000 字</string>
+    <string name="error_date">请选择有效日期</string>
+    <string name="error_load">读取失败，请重新加载</string>
+    <string name="error_save">保存失败，请重试</string>
+    <string name="error_delete">删除失败，请重试</string>
+    <string name="error_missing">这条备忘录已不存在</string>
+    <string name="no_content">暂无内容</string>
+</resources>

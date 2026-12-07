@@ -1,0 +1,35 @@
+app/src/main/java/com/example/personalmemo/data/Note.java
+  s_dbb5f0bc77d946::t_6bbdba26957b45 1
+app/src/main/java/com/example/personalmemo/data/NoteValidator.java
+  s_dbb5f0bc77d946::t_6bbdba26957b45 1
+app/src/main/java/com/example/personalmemo/EditNoteActivity.java
+  s_dbb5f0bc77d946::t_6bbdba26957b45 19-22
+app/src/main/res/values/themes.xml
+  s_dbb5f0bc77d946::t_6bbdba26957b45 1-13
+app/src/main/java/com/example/personalmemo/MainActivity.java
+  s_dbb5f0bc77d946::t_6bbdba26957b45 12-14
+app/src/main/java/com/example/personalmemo/NoteAdapter.java
+  s_dbb5f0bc77d946::t_6bbdba26957b45 10-11
+app/src/main/AndroidManifest.xml
+  s_dbb5f0bc77d946::t_6bbdba26957b45 7,10
+README.md
+  s_dbb5f0bc77d946::t_6bbdba26957b45 36-37,40-41,43-45,47-48
+app/src/main/java/com/example/personalmemo/data/NoteDatabaseHelper.java
+  s_dbb5f0bc77d946::t_6bbdba26957b45 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e1d2cae3e34ba15fa61b8fa3b00a86f132bbd67a",
+  "prompts": {},
+  "sessions": {
+    "s_dbb5f0bc77d946": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24e69-a46a-7d80-9256-debfa1958c8d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "ztygod <2739022972@qq.com>"
+    }
+  }
+}

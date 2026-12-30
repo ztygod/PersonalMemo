@@ -13,7 +13,7 @@ import java.util.List;
 /** 使用 Android 自带 SQLite，数据保存在应用内部目录。 */
 public final class NoteDatabaseHelper extends SQLiteOpenHelper {
     private static final String DATABASE_NAME = "personal_memo.db";
-    private static final int DATABASE_VERSION = 1;
+    private static final int DATABASE_VERSION = 3;
     private static final String TABLE_NOTES = "notes";
     private static final String ID = "_id";
     private static final String TITLE = "title";
@@ -41,11 +41,15 @@ public final class NoteDatabaseHelper extends SQLiteOpenHelper {
                 + UPDATED_AT + " INTEGER NOT NULL)");
         db.execSQL("CREATE INDEX index_notes_date ON " + TABLE_NOTES
                 + " (" + NOTE_DATE + " DESC, " + UPDATED_AT + " DESC, " + ID + " DESC)");
+        LocalAccountStore.createTable(db);
     }
 
     @Override
     public void onUpgrade(SQLiteDatabase db, int oldVersion, int newVersion) {
-        // 第一版没有升级步骤。以后修改表结构时，应添加 ALTER TABLE 迁移语句。
+        if ((oldVersion == 1 || oldVersion == 2) && newVersion == DATABASE_VERSION) {
+            LocalAccountStore.createTable(db);
+            return;
+        }
         // 不直接删表重建，以免丢失已保存的备忘录。
         throw new SQLiteException("Missing database migration from "
                 + oldVersion + " to " + newVersion);

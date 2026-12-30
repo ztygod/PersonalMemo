@@ -4,6 +4,8 @@ import android.app.Activity;
 import android.content.Intent;
 import android.database.sqlite.SQLiteException;
 import android.os.Bundle;
+import android.view.Menu;
+import android.view.MenuItem;
 import android.view.View;
 import android.widget.Button;
 import android.widget.ListView;
@@ -27,6 +29,10 @@ public final class MainActivity extends Activity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        if (!LoginSession.isSignedIn()) {
+            LoginSession.signOut(this);
+            return;
+        }
         setContentView(R.layout.activity_main);
         setTitle(R.string.main_title);
         database = new NoteDatabaseHelper(this);
@@ -52,7 +58,21 @@ public final class MainActivity extends Activity {
     protected void onResume() {
         super.onResume();
         // 从编辑页面返回时重新查询，确保新增、修改和删除立即反映到列表。
-        loadNotes();
+        if (database != null && LoginSession.isSignedIn()) {
+            loadNotes();
+        }
+    }
+
+    @Override
+    public boolean onCreateOptionsMenu(Menu menu) {
+        if (!LoginSession.isSignedIn()) {
+            return false;
+        }
+        menu.add(R.string.logout).setOnMenuItemClickListener(item -> {
+            LoginSession.signOut(this);
+            return true;
+        }).setShowAsAction(MenuItem.SHOW_AS_ACTION_IF_ROOM);
+        return true;
     }
 
     private void openEditor(long noteId) {
@@ -88,7 +108,9 @@ public final class MainActivity extends Activity {
 
     @Override
     protected void onDestroy() {
-        database.close();
+        if (database != null) {
+            database.close();
+        }
         super.onDestroy();
     }
 }

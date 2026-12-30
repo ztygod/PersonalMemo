@@ -42,6 +42,10 @@ public final class EditNoteActivity extends Activity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        if (!LoginSession.isSignedIn()) {
+            LoginSession.signOut(this);
+            return;
+        }
         setContentView(R.layout.activity_edit_note);
         titleInput = findViewById(R.id.title_input);
         contentInput = findViewById(R.id.content_input);
@@ -87,6 +91,7 @@ public final class EditNoteActivity extends Activity {
         }
     }
 
+    // 初始化编辑页面的表单，并在页面被重新创建时，恢复用户尚未保存的输入内容
     private void restoreForm(Bundle state) {
         String title = originalNote.getTitle();
         String content = originalNote.getContent();
@@ -253,7 +258,9 @@ public final class EditNoteActivity extends Activity {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU && backCallback != null) {
             getOnBackInvokedDispatcher().unregisterOnBackInvokedCallback(backCallback);
         }
-        database.close();
+        if (database != null) {
+            database.close();
+        }
         super.onDestroy();
     }
 }

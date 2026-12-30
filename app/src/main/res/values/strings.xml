@@ -2,6 +2,25 @@
 <resources>
     <string name="app_name">个人备忘录</string>
     <string name="main_title">我的备忘录</string>
+    <string name="login_title">登录备忘录</string>
+    <string name="login_help">输入本机账号，查看和编辑备忘录。</string>
+    <string name="login_action">登录</string>
+    <string name="logout">退出登录</string>
+    <string name="login_username">用户名</string>
+    <string name="login_password">密码</string>
+    <string name="login_confirm_password">确认密码</string>
+    <string name="register_title">创建本机账号</string>
+    <string name="register_help">首次使用请创建本机账号，密码至少 8 个字符。</string>
+    <string name="register_action">注册并登录</string>
+    <string name="login_username_required">请输入用户名</string>
+    <string name="login_password_required">请输入密码</string>
+    <string name="register_password_short">密码至少需要 8 个字符</string>
+    <string name="register_password_mismatch">两次输入的密码不一致</string>
+    <string name="login_loading">正在读取本机账号…</string>
+    <string name="login_checking">正在验证…</string>
+    <string name="login_invalid_credentials">用户名或密码错误</string>
+    <string name="login_database_error">账号暂时无法访问，请重试</string>
+    <string name="register_account_exists">本机已创建账号，请登录。</string>
     <string name="add_note">新增备忘录</string>
     <string name="edit_note">编辑备忘录</string>
     <string name="list_summary">共 %1$d 条备忘录 · 按日期倒序排列</string>

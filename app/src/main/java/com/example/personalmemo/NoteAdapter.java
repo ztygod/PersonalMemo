@@ -17,6 +17,7 @@ public final class NoteAdapter extends ArrayAdapter<Note> {
         super(context, 0, new ArrayList<>());
     }
 
+    // 当 ListView 需要显示某个列表项时，就会调用这个方法
     @Override
     public View getView(int position, View convertView, ViewGroup parent) {
         View row = convertView;
